@@ -150,6 +150,6 @@ public final class BaseAlarm {
 
     private static void play(MinecraftClient mc, SoundEvent sound, float pitch, float volume) {
         // master() = unabhängig von der Spielerposition, Kategorie "Master"
-        mc.getSoundManager().play(PositionedSoundInstance.master(sound, pitch, volume));
+        mc.getSoundManager().play(PositionedSoundInstance.ui(sound, pitch, volume));
     }
 }
