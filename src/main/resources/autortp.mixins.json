@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "de.obsidian.autortp.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ToastManagerMixin",
+    "ChatHudMixin",
+    "InGameHudMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
